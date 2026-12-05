@@ -17,7 +17,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
 
           # Options
-          user: Tushar0i
+          user: tusharthk
           template: classic
           # base: header, community, repositories, metadata
           config_timezone: Asia/Calcutta
